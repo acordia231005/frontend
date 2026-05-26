@@ -1,1 +1,35 @@
-<p>alumno works!</p>
+<div class="contenedor">
+    <div class="cabecera">
+        <h1>Gestión de Alumnos</h1>
+        <button class="boton-principal">Nuevo Alumno</button>
+    </div>
+
+    <div class="tarjeta">
+        <div class="tabla">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Apellidos</th>
+                        <th>iPasen</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @for (alumno of alumnos; track alumno.id) {
+                    <tr>
+                        <td><span class="etiqueta">#{{ alumno.id }}</span></td>
+                        <td class="texto-destacado">{{ alumno.nombre }}</td>
+                        <td>{{ alumno.apellidos }}</td>
+                        <td><span class="etiqueta-ipasen">{{ alumno.ipasen }}</span></td>
+                        <td>
+                            <button class="boton-accion">Ver</button>
+                        </td>
+                    </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

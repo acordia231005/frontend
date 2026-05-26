@@ -1,1 +1,33 @@
-<p>profesor works!</p>
+<html>
+
+<body>
+    <h1>Profesores</h1>
+    <input type="text" placeholder="Buscar profesor">
+    <button>Buscar</button>
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Apellidos</th>
+            <th>Acciones</th>
+        </tr>
+        <div class="tarjeta">
+    <div class="tarjetas-cuadricula">
+      @for (prof of profesores; track prof.id) {
+        <div class="tarjeta-profesor">
+          <div class="cabecera-profesor">
+            <div class="avatar-profesor">{{ prof.nombre.charAt(0) }}</div>
+            <div class="info-profesor">
+              <h4>{{ prof.nombre }} {{ prof.apellidos }}</h4>
+              <span class="etiqueta-especialidad">{{ prof.especialidad }}</span>
+            </div>
+          </div>
+          <button class="boton-accion">Ver Perfil</button>
+        </div>
+      }
+    </div>
+  </div>
+    </table>
+</body>
+
+</html>

@@ -1,17 +1,17 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Header } from './header';
+import { BarraLateral } from './barraLateral';
 
-describe('Header', () => {
-  let component: Header;
-  let fixture: ComponentFixture<Header>;
+describe('BarraLateral', () => {
+  let component: BarraLateral;
+  let fixture: ComponentFixture<BarraLateral>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Header],
+      imports: [BarraLateral],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(Header);
+    fixture = TestBed.createComponent(BarraLateral);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });

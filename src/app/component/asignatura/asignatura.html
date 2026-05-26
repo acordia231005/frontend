@@ -1,1 +1,43 @@
-<p>asignatura works!</p>
+<div class="contenedor">
+  <div class="cabecera">
+    <h1>Gestión de Asignaturas</h1>
+    <button class="boton-principal">Nueva Asignatura</button>
+  </div>
+
+  <div class="tarjeta">
+    <div class="tabla">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Horas</th>
+            <th>Profesor</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (asig of asignaturas; track asig.id) {
+            <tr>
+              <td><span class="etiqueta">#{{ asig.id }}</span></td>
+              <td class="texto-destacado">{{ asig.nombre }}</td>
+              <td><span class="etiqueta-horas">{{ asig.horas }}h</span></td>
+              <td>
+                @if (asig.profesor) {
+                  <div class="etiqueta-profesor">
+                    <span>{{ asig.profesor.nombre }} {{ asig.profesor.apellidos }}</span>
+                  </div>
+                } @else {
+                  <span class="texto-atenuado">Sin asignar</span>
+                }
+              </td>
+              <td>
+                <button class="boton-accion">Editar</button>
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

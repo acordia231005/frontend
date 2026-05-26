@@ -1,1 +1,37 @@
-<p>matricula works!</p>
+<div class="contenedor">
+  <div class="cabecera">
+    <h1>Gestión de Matrículas</h1>
+    <button class="boton-principal">Nueva Matrícula</button>
+  </div>
+
+  <div class="tarjeta">
+    <div class="tabla">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Alumno</th>
+            <th>Asignatura</th>
+            <th>Curso</th>
+            <th>Nota Media</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (mat of matriculas; track mat.idMat) {
+            <tr>
+              <td>#{{ mat.idMat }}</td>
+              <td>{{ mat.alumno?.nombre }} {{ mat.alumno?.apellidos }}</td>
+              <td>{{ mat.asignatura?.nombre }}</td>
+              <td>{{ mat.curso }}</td>
+              <td>{{ mat.notaMedia }}</td>
+              <td>
+                <button class="boton-accion">Calificar</button>
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

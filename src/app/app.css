@@ -1,0 +1,17 @@
+.contenedor-principal {
+  display: flex;
+  min-height: 100vh;
+}
+
+.contenido-principal {
+  flex: 1;
+  margin-left: var(--sidebar-width);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.zona-contenido {
+  flex: 1;
+  padding: 2rem;
+}
